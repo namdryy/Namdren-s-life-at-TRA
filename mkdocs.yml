@@ -164,3 +164,4 @@ nav:
   - Projects:
       - Overview: projects/index.md
       - "Project Template": projects/project-template.md
+      - Fabacademy: projects/fabacademy.md
