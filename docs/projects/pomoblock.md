@@ -9,6 +9,9 @@ How it works: A tilt switch, which contains a tiny metal ball, detects when the 
 ![Tilt Sensor Pinout]([https://drive.google.com/thumbnail?id=1xZTK-XoXHuy0RpI4KtjOPkhRBNg_0tKZ=w800)
 
 An Arduino Nano or Raspberry Pi Pico reads that signal and runs a countdown written with millis(), so the cube still responds to input while the timer runs. A short delay in the code stops accidental desk bumps from resetting your session.
+
+![Arduino Nano]([https://drive.google.com/thumbnail?id=1xZTK-XoXHuy0RpI4KtjOPkhRBNg_0tKZ=w800)
+
 RGB LEDs or NeoPixels show the current mode, and a piezo buzzer signals the end.
 
 The enclosure: A two-piece 3D-printed case has a sturdy base for the electronics and a thin white snap-on lid that diffuses the light evenly, with no glue needed.
