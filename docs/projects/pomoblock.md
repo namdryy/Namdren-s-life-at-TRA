@@ -33,6 +33,8 @@ The circuit:
 [Watch the Circuit Video](https://drive.google.com/file/d/11bywrCaeOiij0t2iVlCgIBBpqynDdvkx/view?usp=drive_link)
 
 
+<img src="https://drive.google.com/thumbnail?id=16KQGDaPCOnnupi0xfTbXtJCkD4xCIZiB&sz=w1000" alt="Photo" width="400">
+
 I built the Tap-to-Focus Study Cube because I noticed that my phone was the biggest obstacle to my own studying. Every time I used it as a timer, I ended up checking a notification and losing twenty minutes. A physical cube separates my study time from my phone completely. I only have to tap or tilt it to begin, so there is no app to open and no screen to distract me. A glowing blue LED shows that I'm in a focus session, and a green one shows that I'm on my five-minute break, so I can see how much of my work-and-rest rhythm has passed without looking at a clock. Because starting is so easy, I'm far more likely to actually begin, and over time the cube helps me build a healthy habit of working in 25-minute blocks and resting properly in between.
 
 What I demonstrate:
