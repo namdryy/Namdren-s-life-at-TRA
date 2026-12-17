@@ -6,8 +6,7 @@ The Tap-to-Focus Study Cube is a small, desk-friendly Pomodoro timer built for s
 
 How it works: A tilt switch, which contains a tiny metal ball, detects when the cube is flipped.
 
-https://drive.google.com/file/d/11UQbgPP5xThO8H1EockFGtju2UhZUbw6/view?usp=sharing
-
+![Tilt Sensor Pinout]([https://drive.google.com/thumbnail?id=1xZTK-XoXHuy0RpI4KtjOPkhRBNg_0tKZ=w800)
 
 An Arduino Nano or Raspberry Pi Pico reads that signal and runs a countdown written with millis(), so the cube still responds to input while the timer runs. A short delay in the code stops accidental desk bumps from resetting your session.
 RGB LEDs or NeoPixels show the current mode, and a piezo buzzer signals the end.
