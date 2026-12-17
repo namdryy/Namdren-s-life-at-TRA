@@ -10,8 +10,7 @@ A brief description of what PomoBlock does and tech stack I will use.
 
 ### 𝐋𝐲𝐫𝐢𝐜𝐃𝐞𝐜𝐤
 A brief description of what LyricDeck does and tech stack I will use.  
-
-[View Project](./lyricdeck.md)
+  [View Project](./lyricdeck.md)
 ---
 
 ### 𝐇𝐲𝐝𝐫𝐨𝐒𝐞𝐧𝐬𝐞 𝐌𝐢𝐧𝐢
