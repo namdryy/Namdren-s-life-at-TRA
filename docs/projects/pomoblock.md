@@ -30,6 +30,17 @@ The enclosure: A two-piece 3D-printed case has a sturdy base for the electronics
 
 The circuit: 
 
-Why it matters: It separates studying from your phone, makes the passing of time visible, removes the effort of starting a timer, and builds healthy work-and-rest habits.
+[Watch the Circuit Video](https://drive.google.com/file/d/11bywrCaeOiij0t2iVlCgIBBpqynDdvkx/view?usp=drive_link)
 
-What you demonstrate: 3D design, microcontroller programming, basic electronics, and real testing and iteration, all of which Fab Academy reviewers look for.
+
+I built the Tap-to-Focus Study Cube because I noticed that my phone was the biggest obstacle to my own studying. Every time I used it as a timer, I ended up checking a notification and losing twenty minutes. A physical cube separates my study time from my phone completely. I only have to tap or tilt it to begin, so there is no app to open and no screen to distract me. A glowing blue LED shows that I'm in a focus session, and a green one shows that I'm on my five-minute break, so I can see how much of my work-and-rest rhythm has passed without looking at a clock. Because starting is so easy, I'm far more likely to actually begin, and over time the cube helps me build a healthy habit of working in 25-minute blocks and resting properly in between.
+
+What I demonstrate:
+
+3D design: I design a two-piece 3D-printed case with a snap-fit white diffuser lid, so the LEDs glow evenly and the cube can be opened for repairs.
+
+Microcontroller programming: I program an Arduino Nano or Raspberry Pi Pico to run the 25-minute countdown using millis(), and I add a one-second delay so accidental bumps on my desk don't trigger a session.
+
+
+Basic electronics: I wire a tilt switch or large button, an RGB LED or a few NeoPixels, and a piezo buzzer that beeps when the session ends.
+Testing and iteration: I test the cube in real study sessions, find what doesn't work, such as false triggers or a dim light, and improve the design, code, and wiring until it works reliably.
