@@ -22,7 +22,16 @@ This is the rough sketch I made for the project:
 
 <a href="https://www.tinkercad.com/things/jExGZHjdV8C-project22" target="_blank">View Tinkercad Design</a>
 
-Why it matters?:
+## Circuit:
+
+
+[Watch Video](https://drive.google.com/file/d/1DjvdToAnle-Pz38HtN5pGcITS4cdG9m4/view?usp=sharing)
+
+
+
+## Why it matters?:
+
+
 Music controls stay under your hand. Most people adjust music by switching windows, finding the player, and clicking a tiny slider. The knob and keys give you volume, play/pause, and track skipping through physical controls you can use without looking, even while you're typing, coding, or studying.
 
 It keeps you out of your phone. Reaching for a phone to change a song often leads to notifications, messages, and social media. Dedicated controls on your desk let you change tracks without ever picking it up, which protects your focus.
