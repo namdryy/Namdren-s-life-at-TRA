@@ -29,8 +29,12 @@ Mini-Float-Switch-Water-Level-Liquid-Level-SwitchSafety:
 
 [View Tinkercad Design](https://www.tinkercad.com/things/1i7oN9wtRDt-project31)
 
+## CIRCUIT
 
-Why it matters:
+[Watch Video](https://drive.google.com/file/d/1kF7AoIyNzx3Nu8PQYJaqEt0hSdCZY-L7/view?usp=sharing)
+
+
+## Why it matters:
 
 
 Dry air affects your body. In heated rooms or during winter, indoor humidity often falls well below the comfortable range of roughly 40–60%. Dry air can cause dry skin, chapped lips, irritated eyes, and a scratchy throat. Keeping the room in range makes long hours at a desk more comfortable.
